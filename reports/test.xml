@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report>
+  <files>6</files>
+  <directories>2</directories>
+  <totalSize>153742</totalSize>
+  <extensions>
+    <extension name=".ts" count="3"/>
+    <extension name=".json" count="1"/>
+    <extension name=".jpg" count="2"/>
+  </extensions>
+</report>

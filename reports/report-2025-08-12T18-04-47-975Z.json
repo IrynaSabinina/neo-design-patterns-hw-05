@@ -1,0 +1,23 @@
+{
+  "totalFiles": 567,
+  "totalDirs": 95,
+  "totalSize": 28166697,
+  "extensions": {
+    "no_ext": 42,
+    ".sample": 14,
+    ".idx": 1,
+    ".pack": 1,
+    ".rev": 1,
+    ".ts": 264,
+    ".md": 32,
+    ".csv": 2,
+    ".json": 51,
+    ".js": 95,
+    ".mjs": 8,
+    ".map": 42,
+    ".cts": 4,
+    ".mts": 6,
+    ".txt": 2,
+    ".xml": 2
+  }
+}
